@@ -87,11 +87,11 @@
     },
     "content_for_index": [],
     "blocks": {
-      "10366665434008408820": {
-        "type": "shopify://apps/pick-up-where-you-left-off/blocks/recently-viewed/01a16302-2fdc-7f98-a302-336cb972d9e2",
+      "17583175543582997869": {
+        "type": "shopify://apps/recently-viewed-app/blocks/recently-viewed/01a22c05-53a7-71d2-ae7a-dc52663f0906",
         "disabled": false,
         "settings": {
-          "heading": "Pick Up Where You Left Off",
+          "heading": "Recently Viewed Products",
           "product_limit": 4
         }
       }
