@@ -94,7 +94,7 @@
       "name": "Featured Collection",
       "settings": {
         "title": "Featured Collection",
-        "collection": "",
+        "collection": "feature-collection",
         "products_to_show": 8,
         "show_navigation": true,
         "show_pagination": true
