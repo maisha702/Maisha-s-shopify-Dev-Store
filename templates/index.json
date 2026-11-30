@@ -88,12 +88,24 @@
         "product_limit": 4,
         "show_price": true
       }
+    },
+    "featured_collection_P6QjCG": {
+      "type": "featured-collection",
+      "name": "Featured Collection",
+      "settings": {
+        "title": "Featured Collection",
+        "collection": "",
+        "products_to_show": 8,
+        "show_navigation": true,
+        "show_pagination": true
+      }
     }
   },
   "order": [
     "hero_banner_khf66g",
     "customer_reviews_rjC9Ah",
     "meta_featured_collection_Epa6V4",
-    "recently_viewed_products_jgJdAh"
+    "recently_viewed_products_jgJdAh",
+    "featured_collection_P6QjCG"
   ]
 }
